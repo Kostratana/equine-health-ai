@@ -1,6 +1,6 @@
 # Equine knowledge base
 
-This evolving collection supports the custom Equine Health AI model. It is a documentation and source-index area, not a clinically validated knowledge base.
+This evolving collection supports the custom Horse Health model. It is a documentation and source-index area, not a clinically validated knowledge base.
 
 ## Knowledge domains
 

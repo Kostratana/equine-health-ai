@@ -1,10 +1,10 @@
-# Equine Health AI
+# Horse Health
 
 **Custom model · Custom architecture · Golden Dragon AI Studio**
 
 Developed by **Svetlana Rumyantseva**, Data Scientist / AI Systems Architect.
 
-Equine Health AI is an experimental multimodal AI system for equine health research. It combines a custom horse-shaped anatomical hierarchy, a mesh of sensor relationships, and a virtual nervous system to investigate how multisensor evidence can support regional anomaly localization and recognition of normal states. The model uses a head-rooted custom neural tree, comparing classical and hybrid quantum-simulated feature fusion.
+Horse Health is an experimental multimodal AI system for equine health research. It combines a custom horse-shaped anatomical hierarchy, a mesh of sensor relationships, and a virtual nervous system to investigate how multisensor evidence can support regional anomaly localization and recognition of normal states. The model uses a head-rooted custom neural tree, comparing classical and hybrid quantum-simulated feature fusion.
 
 [Project and live demo](https://www.goldendragonai.com/solutions/animal-health) · [Research results](results/benchmark.md) · [Equine knowledge base](knowledge/README.md)
 
